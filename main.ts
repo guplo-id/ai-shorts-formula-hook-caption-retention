@@ -8,7 +8,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const FORMULA = `FORMULA: 0-2s alarm, "My wallet moved overnight." Loop: "What did it do?" Word-by-word captions, yellow keywords, low. 0-6s balance jump; 7-18s 02:00/03:30/05:00, 1 line each; 19-24s the failure; 25-30s balance + "Tomorrow?" CapCut, ElevenLabs, 9:16 30fps. Same every Short.`;
+const FORMULA = `FORMULA: 0-2s alarm, "My wallet moved overnight." Loop: "What did it do?" Word-by-word captions, yellow keywords, low. 0-6s balance jump; 7-18s 02:00/03:30/05:00, 1 line each; 19-24s the failure; 25-30s balance + "Tomorrow?" CapCut, ElevenLabs, 9:16 30fps. Repeat always.`;
 
 function main(): void {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";

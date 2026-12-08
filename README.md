@@ -12,7 +12,7 @@ A compact, repeatable formula for AI Shorts: a two-second hook template, a word-
 node main.ts
 ```
 
-The program writes the formula (274 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
+The program writes the formula (270 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
 
 ---
 
