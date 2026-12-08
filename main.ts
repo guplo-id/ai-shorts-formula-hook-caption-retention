@@ -19,3 +19,5 @@ function main(): void {
 }
 
 main();
+
+// Beat map: 0-6s balance jump · 7-18s agent log (02:00/03:30/05:00) · 19-24s the failure · 25-30s balance + "Tomorrow?" payoff that loops into the next Short.
